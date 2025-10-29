@@ -1,0 +1,736 @@
+@charset "utf-8";
+
+@font-face {
+    font-family: 'Forum';
+    src: url('../font/Forum-Regular.ttf') format('truetype'); 
+}
+body {
+	display: flex;
+	flex-direction: column;
+	background-color: #FBF3E2;
+	min-height: 100vh;
+    margin: 0;
+}
+
+/* 1 КОНТЕЙНЕР С ШАПКОЙ --------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+.header {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center; 
+    background-image: url("../images/1.jpg"); /* Изображение фона!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+    background-size: cover; /* Масштабирование изображения */
+    background-position: center; /* Центрирование изображения */
+    height: 548px; 
+    color: #FBF3E2;
+    
+}
+
+.header-content {
+    display: flex;
+	align-items: center;
+    flex-direction: column;
+    height: 100%; /* Занимает всю высоту заголовка */
+    position: relative; /* Позволяет размещать кнопки поверх содержимого */
+    z-index: 1; /* Потенциальное значение для отображения над другими элементами */
+}
+
+.header-buttons {
+	display: flex;
+	padding: 2%; /* Отступы вокруг содержимого */
+	justify-content: space-between; /* Распределяет кнопки по горизонтали с равными промежутками между ними */
+	align-content: center; /* Выравнивает кнопки по вертикали */
+	width: 76.5%
+}
+
+.header-title {
+    margin-top: 20px;
+	margin-bottom: 30px;
+	font-family: 'Forum';
+	font-size: 128px;
+}
+
+.header-description {
+    margin: 0; /* Убираем отступы для описания */
+	font-family: 'Forum';
+	font-size: 24px;
+	text-align: center;
+}
+
+
+.btn {
+    display: flex;
+    align-items: center; /* Выравнивание элементов внутри кнопки */
+    padding: 0.417em 1.291em; /* Отступы внутри кнопок */
+    border: none;
+    border-radius: 24px; /* Закругленные углы */
+	color: #FBF3E2;
+    background-color: rgba(255, 255, 255, 0);
+	font-size: 24px; 
+    font-family: 'Forum';
+	position: relative; /* Добавлено для позиционирования кнопок */
+    z-index: 1; /* Устанавливаем z-index выше градиента */
+}
+
+.btn:hover {
+    background-color: rgba(255, 255, 255, 0); 
+    border: 1px solid #F4A258; 
+    color: #F4A258; 
+}
+
+.btn:active {
+    border: 1px solid #FBF3E2; 
+    color: #FBF3E2; 
+    background-color: rgba(255, 255, 255, 0);
+}
+
+/* Градиент */
+.header::before {
+    content: '';
+    position: absolute; /* Для наложения градиента */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 70%;
+    background: linear-gradient(to bottom, rgba(0, 61, 90, 100), rgba(0, 0, 255, 0) 100%);
+    z-index: 0; /* Позволяет содержимому быть выше градиента */
+}
+
+/* 2 КОНТЕЙНЕР С ИНФОРМАЦИЕЙ --------------------------------------------------------------------------------------------------------------------------------------------------------*/
+.info-container {
+    display: flex; 
+    justify-content: center; /* Выравнивание по центру по вертикали */
+}
+
+.info {
+    display: flex;
+    justify-content: center; /* Выравнивание по центру по вертикали */
+    margin: 140px 0; /* Отступы сверху и снизу для контейнера */
+	width: 76.5%;
+}
+
+.img {
+	display: flex;
+	justify-content: center;
+	margin-right: 1.3%; /* Отступ между изображением и блоком справа */
+}	
+
+.info-image {
+    width: auto;
+    height: 604px;
+}
+
+.info-block {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+    background-color: #003D5A; 
+	height: 568px;
+    color: #FBF3E2; 
+    padding: 1.3%; /* Отступы внутри цветного блока */
+	width: 62%;
+}
+
+.info-subtitle {
+	font-family: 'Forum';
+    font-size: 96px; 
+    margin-left: 11.65%;
+	margin-top: 46px;
+	margin-bottom: 40px;
+}
+
+.info-text {
+	font-family: 'Forum';
+    font-size: 24px; 
+    margin-bottom: 50px;
+	margin-left: 11.65%;
+}
+
+.info-btn {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-family: 'Forum';
+    padding: 0.417em 1.291em; /* Отступы кнопки */
+    border: none; /* Без границы */
+    border-radius: 24px; /* Закругленные углы */
+    background-color: #F4A258; 
+    color: #FBF3E2; 
+    font-size: 24px; 
+	margin-right: 11.65%;
+	margin-left: 46.86%;
+}
+.info-btn:hover {
+    border: 2px solid #F4A258; 
+    color: #F4A258; 
+	background-color: #FBF3E2;
+}
+
+.info-btn:active {
+    border: 2px solid #003D5A; 
+    color: #003D5A; 
+    background-color: #FBF3E2 
+}
+
+.info-btn:hover svg path {
+    fill: #F4A258; /* Цвет стрелки при наведении */
+}
+
+.info-btn:active svg path {
+    fill: #003D5A; /* Цвет стрелки при нажатии */
+}
+
+/* 3 КОНТЕЙНЕР С ФОРМАМИ ДЛЯ ЗАПИСИ --------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+.form-title {
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	margin-top: 0px;
+	margin-bottom: 55px;
+	font-family: 'Forum';
+    font-size: 96px;
+	color: #003D5A;
+	line-height: 1.0; 
+}
+
+.main-form-cont{
+	display: flex;
+	justify-content: center;
+}
+
+.forms-cont {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: flex-end;
+	width: 70%;
+}
+
+.third-cont {
+	display: flex;
+	align-content: center;
+	justify-content: space-between;
+	width: 53.5%;
+	margin-right: 3%;
+}
+
+.first-column {
+	display: flex;
+	flex-direction: column;
+	margin-right: 5%;
+	
+}
+
+.second-column {
+	display: flex;
+	flex-direction: column;
+	margin-right: 5%;
+}
+
+.third-column {
+	display: flex;
+	flex-direction: column;
+}
+
+.input-field1 {
+	padding: 7.2% 11.3%;
+    border: 2px solid #003D5A;
+	background-color: #FBF3E2;
+	color: #003D5A;
+	font-size: 24px;
+	text-align: center;
+	font-family: 'Forum';
+    border-radius: 25px;
+	margin-bottom: 4.6%;
+}
+
+.input-field1:hover {
+	border: 2px solid #F4A258; 
+    color: #F4A258; 
+	background-color: #FBF3E2;
+}
+
+
+.input-field1:active {
+	
+}
+
+
+
+.input-field, .input-time {
+    padding: 7.2% 11.3%;
+    border: 2px solid #003D5A;
+	background-color: #FBF3E2;
+	color: #003D5A;
+	font-size: 24px;
+	text-align: center;
+	font-family: 'Forum';
+    border-radius: 25px;
+}
+
+.input-field:hover, .input-time:hover {
+	border: 2px solid #F4A258; 
+    color: #F4A258; 
+	background-color: #FBF3E2;
+}
+
+.submit-btn {
+	display: flex;
+	align-content: center;
+	text-align: center;
+	height: 70px;
+    padding: 1.1% 3.1% ;
+    background-color: #708C69;
+    color: #FBF3E2;
+    border: none;
+    border-radius: 25px;
+	font-size: 32px;
+	font-family: 'Forum';
+	
+}
+
+.submit-btn:hover {
+	background: #FBF3E2;
+	border: 2px solid #708C69;
+	color: #708C69;
+}
+
+.submit-btn:active {
+	background: #FBF3E2;
+	border: 2px solid #003D5A;
+	color: #003D5A;
+}
+
+.success-message {
+    position: fixed; /* Фиксированное позиционирование */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Полупрозрачный фон */
+    z-index: 1000; /* Глубина отображения выше остальных элементов */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+	width: 1080px;
+	height: 489px;
+    background: #708C69; /* Фон модального окна */
+    color: #FBF3E2;
+	font-family: 'Forum';
+    padding: 20px; /* Отступы внутри модального окна */
+    border-radius: 30px; /* Закругленные углы */
+    text-align: center; /* Выравнивание текста по центру */
+}
+
+.sucess-title {
+	margin-left: 127px;
+	margin-right: 127px;
+	margin-top: 106px;
+	font-size: 64px;
+	margin-bottom: 34px;
+}	
+
+.sucess-discr {
+	font-size: 24px;
+	margin-bottom: 34px;
+}
+
+.close-btn {
+	font-family: 'Forum';
+    padding: 15px 38px; /* Отступы кнопки */
+    border: none; /* Без границы */
+    border-radius: 25px; /* Закругленные углы */
+    background-color: #F4A258; /* Цвет кнопки */
+    color: #FBF3E2; /* Цвет текста кнопки */
+    font-size: 32px; /* Размер шрифта кнопки */
+}
+
+.close-btn-x {
+	display: flex;
+	justify-content: flex-end;
+	font-family: 'Forum';
+    border: none; /* Без границы */
+    background-color: #708C69; /* Цвет кнопки */
+    color: #FBF3E2; /* Цвет текста кнопки */
+    font-size: 32px; /* Размер шрифта кнопки */
+}
+
+.close-btn-x:hover {
+    border: none; /* Цвет контура при наведении */
+    color: #F4A258; /* Цвет текста при наведении */
+	background-color: #708C69;
+}
+
+.close-btn-x:active {
+	border: none; /* Цвет контура при наведении */
+    color: #FBF3E2; /* Цвет текста при наведении */
+	background-color: #708C69;
+}
+
+.close-btn:hover {
+    border: 2px solid #F4A258; /* Цвет контура при наведении */
+    color: #F4A258; /* Цвет текста при наведении */
+	background-color: #FBF3E2;
+}
+
+.close-btn:active {
+    border: 2px solid #708C69; /* Цвет границы при нажатии */
+    color: #708C69; /* Цвет текста при нажатии */
+    background-color: #FBF3E2 /* Цвет фона при нажатии */
+}
+
+/* 4 КОНТЕЙНЕР С КАРТИНКОЙ НА ФОНЕ О МАРШРУТАХ--------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+.extra-infooo{
+	display: flex;
+	justify-content: center;
+}
+
+.extra-info {
+	width: 70%;
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	align-items: center; 
+    background-image: url('../images/5.jpg'); /* Изображение фона */
+    background-size: cover; /* Масштабирование изображения */
+    background-position: center; /* Центрирование изображения */
+    height: 792px;
+    color: #FBF3E2;
+	margin-top: 140px;
+}
+
+.extra-extra{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin-left: 15%;
+	margin-top: 0px;
+	width: 100%;
+	
+}
+.extra-titles{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-around;
+	width: 100%;
+	height: 100%;
+	margin-bottom: 33%;
+}
+
+.extra-title {
+	font-size: 40px;
+	color: #003D5A;
+}
+
+.extra-title2 {
+	font-size: 96px;
+	color: #003D5A;
+	margin-top: 25%;
+	margin-bottom: 3%;
+	margin-left: 0%;
+}
+
+.extra-first {
+	font-size: 40px;
+	color: #FBF3E2;
+}
+
+.extra-second {
+	font-size: 40px;
+	color: #FBF3E2;
+}
+
+.extra-first-discr {
+	font-size: 24px;
+	color: #FBF3E2;
+}
+
+.extra-second-discr {
+	font-size: 24px;
+	color: #FBF3E2;
+}
+
+.line {
+	border: 0px; /* Убираем стандартные стили границы */
+    height: 2px; /* Высота линии */
+    background-color: #003D5A;
+	width: 100%;
+}
+
+/* 5 КОНТЕЙНЕР С УСЛУГАМИ--------------------------------------------------------------------------------------------------------------------------------------------------*/
+.super-container{
+	display: flex;
+	justify-content: center;
+	margin-bottom: 55px;
+	
+}
+
+.super-title {
+	margin-bottom: 55px;
+	margin-top: 140px;
+	display: flex;
+	justify-content: center;
+	font-family: 'Forum';
+    font-size: 96px;
+	color: #003D5A;
+	line-height: 1.0; 
+}
+
+.super-services {
+	display: flex;
+	width: 70%;
+	flex-direction: row;
+	justify-content: space-between;
+}
+
+.super-first {
+	position: relative; /* Позволяет позиционировать дочерние элементы */
+    overflow: hidden;
+	display: flex;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+    background-color: #90BFD8; 
+    color: #FBF3E2;
+	border-radius: 24px;
+	height: 271px;
+	width: 14.9%;
+	font-size: 32px;
+}
+
+.service-image {
+    position: absolute; /* Позволяет наложить изображение на текст */
+    top: 0;
+    left: 0;
+    width: 100%; /* Занимает всю ширину контейнера */
+    height: 100%; /* Занимает всю высоту контейнера */
+    object-fit: cover; /* Сохраняет пропорции изображения */
+    opacity: 0; /* Скрывает изображение по умолчанию */
+    transition: opacity 0.3s ease; /* Плавный переход для эффекта */
+}
+
+.super-first:hover .sf {
+    opacity: 0; /* Скрывает текст при наведении */
+    transition: opacity 0.3s ease; /* Плавный переход для текста */
+}
+
+.super-first:hover .service-image {
+    opacity: 1; /* Показывает изображение при наведении */
+}
+
+.super-second {
+	position: relative; /* Позволяет позиционировать дочерние элементы */
+    overflow: hidden;
+	display: flex;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+    background-color: #F4A258; 
+    color: #FBF3E2;
+	border-radius: 24px;
+	height: 271px;
+	width: 14.9%;
+	font-size: 32px;
+}
+
+.super-second:hover .sf {
+    opacity: 0; /* Скрывает текст при наведении */
+    transition: opacity 0.3s ease; /* Плавный переход для текста */
+}
+
+.super-second:hover .service-image {
+    opacity: 1; /* Показывает изображение при наведении */
+}
+
+.super-third {
+	position: relative; /* Позволяет позиционировать дочерние элементы */
+    overflow: hidden;
+	display: flex;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+    background-color: #003D5A; 
+    color: #FBF3E2;
+	border-radius: 24px;
+	height: 271px;
+	width: 14.9%;
+	font-size: 32px;
+}
+
+.super-third:hover .sf {
+    opacity: 0; /* Скрывает текст при наведении */
+    transition: opacity 0.3s ease; /* Плавный переход для текста */
+}
+
+.super-third:hover .service-image {
+    opacity: 1; /* Показывает изображение при наведении */
+}
+
+.super-fourth {
+	position: relative; /* Позволяет позиционировать дочерние элементы */
+    overflow: hidden;
+	display: flex;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+    background-color: #90BFD8; 
+    color: #FBF3E2;
+	border-radius: 24px;
+	height: 271px;
+	width: 14.9%;
+	font-size: 32px;
+}
+
+.super-fourth:hover .sf {
+    opacity: 0; /* Скрывает текст при наведении */
+    transition: opacity 0.3s ease; /* Плавный переход для текста */
+}
+
+.super-fourth:hover .service-image {
+    opacity: 1; /* Показывает изображение при наведении */
+}
+
+.super-fifth {
+	position: relative; /* Позволяет позиционировать дочерние элементы */
+    overflow: hidden;
+	display: flex;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+    background-color: #90BFD8; 
+    color: #FBF3E2;
+	border-radius: 24px;
+	height: 271px;
+	width: 14.9%;
+	font-size: 32px;
+}
+
+.super-fifth:hover .sf {
+    opacity: 0; /* Скрывает текст при наведении */
+    transition: opacity 0.3s ease; /* Плавный переход для текста */
+}
+
+.super-fifth:hover .service-image {
+    opacity: 1; /* Показывает изображение при наведении */
+}
+
+.super-sixth {
+	position: relative; /* Позволяет позиционировать дочерние элементы */
+    overflow: hidden;
+	display: flex;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+    background-color: #003D5A; 
+    color: #FBF3E2;
+	border-radius: 24px;
+	height: 271px;
+	width: 14.9%;
+	font-size: 32px;
+}
+
+.super-sixth:hover .sf {
+    opacity: 0; /* Скрывает текст при наведении */
+    transition: opacity 0.3s ease; /* Плавный переход для текста */
+}
+
+.super-sixth:hover .service-image {
+    opacity: 1; /* Показывает изображение при наведении */
+}
+
+.baton {
+	display: flex;
+	justify-content: flex-end;
+	margin-right: 17.9%;
+}
+
+.info-btnn{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-family: 'Forum';
+    padding: 0.417em 1.291em; /* Отступы кнопки */
+    border: none; /* Без границы */
+    border-radius: 24px; /* Закругленные углы */
+    background-color: #F4A258; 
+    color: #FBF3E2; 
+    cursor: pointer; /* Указатель курсора */
+    font-size: 24px;
+}
+
+.info-btnn:hover {
+    border: 2px solid #F4A258; 
+    color: #F4A258; 
+	background-color: #FBF3E2;
+}
+
+.info-btnn:active {
+    border: 2px solid #003D5A; 
+    color: #003D5A; 
+    background-color: #FBF3E2 
+}
+
+.info-btnn:hover svg path {
+    fill: #F4A258; /* Цвет стрелки при наведении */
+}
+
+.info-btnn:active svg path {
+    fill: #003D5A; /* Цвет стрелки при нажатии */
+}
+
+.info-btnn svg {
+    margin-left: 0.9em; /* Отступ между текстом и стрелочкой */
+}
+
+/* 6 КОНТЕЙНЕР ФУТЕР--------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+.footer-container {
+	display: flex;
+	flex-direction: column;
+	margin-top: 140px;
+	height: 375px;
+	background: #003D5A;
+	color: #FBF3E2;
+	font-size: 40px;
+
+}
+
+.columns {
+	display: flex;
+	justify-content: space-between;
+	margin-right: 17%;
+	margin-left: 17%;
+}
+
+.logotip {
+	display: flex;
+	justify-content: center;
+	margin-top: 2.9%;
+}	
+
+.links {
+	display: flex;
+	
+	justify-content: space-between;
+	width: 70%;
+}	
+
+.logo {
+	width: auto;
+	height: 81px;
+}
+
+.icon {
+	width: auto;
+	height: 45px;
+}
+
+
+.icon:hover {
+    color: #F4A258; 
+}	

@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signing</title>
+<link href="css/gallery.css" rel="stylesheet" type="text/css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+	
+<style>
+	@font-face {
+    font-family: 'Forum';
+    src: url('font/Forum-Regular.ttf') format('truetype');
+}
+	body {
+		font-family: 'Forum';
+		font-size: 1.5rem;
+		display: flex;
+		justify-content: center;
+		flex-direction: column;
+		background-color: #FBF3E2;
+		min-height: 100vh;
+		margin: 0;
+	}
+	
+	.grid-header {
+    display: grid;
+	width: 80%; 
+	margin-left: 8.5%;
+    grid-gap: 5vw;
+    padding: 2rem; 
+    grid-template-columns: repeat(5, 1fr); 
+    grid-template-rows: auto;
+    font-family: 'Forum';
+    font-size: 1.5rem; 
+    color: #013D59;
+}
+
+.btn {
+    border: none;
+	padding: 0.6rem;
+    border-radius: 1.5rem;
+    color: #013D59;
+    background-color: rgba(255, 255, 255, 0);
+    font-size: 1.5rem; 
+    font-family: 'Forum';
+}
+
+.btn:hover {
+    background-color: rgba(255, 255, 255, 0);
+    border: 0.0625rem solid #F4A258;
+    color: #F4A258;
+}
+
+.btn:active {
+    border: 0.0625rem solid #013D59; 
+    color: #013D59;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+	.form-control {
+  width: 100%; 
+  background-color: #FBF3E2;
+  color: #003D5A;
+  border-color: #003D5A;
+  border-width: 2px; 
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+	
+.form-control:hover {
+    border-color: #F4A258; /* Цвет обводки при наведении */
+    box-shadow: none; /* убирает изначальную тень */
+}
+
+
+.btn-success {
+  background-color: #708C69;
+  color: #FBF3E2;
+  border-color: #708C69;
+}
+
+.btn-success:hover {
+  background-color: #FBF3E2;
+  color: #708C69;
+  border-color: #708C69;
+}
+
+.btn-success:active {
+  background-color: #FBF3E2;
+  color: #003D5A;
+  border-color: #003D5A;
+}
+
+.form-select {
+    background-color: #FBF3E2;
+    color: #003D5A;
+    border-color: #003D5A;
+    border-width: 2px;
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+.form-select:focus {
+    border-color: #F4A258;
+    box-shadow: none;
+}
+
+	
+	.title {
+    line-height: 0.9; /* уменьшает межстрочное расстояние */
+}
+	
+    .extra-infooo {
+        margin-top: 140px;
+        padding: 2rem 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .extra-content {
+        text-align: center;
+        width: 70%;
+		height: 1362px;
+        margin: 0 auto;
+        padding: 2rem;
+        color: #FBF3E2;
+        background-image: url('images/1.png');
+        background-size: cover;
+        background-position: center;
+        position: relative; /* для текста поверх */
+
+    }
+.extra-title2 {
+            font-size: 4rem;
+            margin-bottom: 8rem;
+			margin-top: 4rem;
+        }
+
+        .extra-first, .extra-second {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            font-weight: bold;
+        }
+
+        .extra-first-discr, .extra-second-discr {
+            font-size: 1.4rem;
+            line-height: 1.5;
+        }
+
+        .extra-titles {
+            margin-bottom: 2rem;
+			text-align: left;
+			padding: 4rem;
+			margin-left: 10%;
+        }
+
+        @media (max-width: 768px) {
+            .extra-titles {
+                flex-direction: column;
+            }
+            .extra-content {
+                max-width: 90%;
+            }
+        }
+
+.footer-container {
+    display: grid;
+    grid-template-rows: auto 1fr; /* две строки первая для колонок, вторая для логотипа */
+    width: 100%;
+    margin-top: 140px;
+    height: 375px;
+    background: #003D5A;
+    color: #FBF3E2;
+    font-size: 40px;
+	padding-top: 3rem;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 0 17%;
+	justify-items: center;
+}
+
+.logotip {
+    display: grid;
+    justify-content: center;
+    margin-top: 2.9%;
+}
+
+.links {
+    display: grid;
+    grid-template-columns: repeat(3, 45px); /* три колонки для иконок */
+    gap: 66px;
+}
+
+.logo {
+    width: auto;
+    height: 81px;
+
+}
+
+.icon {
+    width: auto;
+    height: 45px;
+}
+	
+</style>
+
+</head>
+
+<body>
+	
+	<div class="grid-header">
+		<button class="btn" onclick="location.href='index.html'">Главная</button>
+		<button class="btn">О компании</button>
+		<button class="btn">Запись</button>
+		<button class="btn" onclick="location.href='services.html'">Услуги</button>
+		<button class="btn" onclick="location.href='gallery.html'">Галерея фотографий</button>
+	</div>
+		
+
+	<p class="title">Запишитесь<br>на прогулку</p>
+	
+	
+<div class="container">
+  <div class="row justify-content-center">
+    <div class="col-md-12 col-lg-12">
+      <form id="myForm">
+        <div class="row">
+          <div class="col-md-3 mb-3">
+            <input type="text" class="form-control form-control-lg rounded-pill border-success" placeholder="ФИО">
+          </div>
+          <div class="col-md-3 mb-3">
+            <select id="service" class="form-select form-select-lg rounded-pill border-success">
+              <option value="" disabled selected>Выберите услугу</option>
+              <option value="Прогулка на яхте">Прогулка на яхте</option>
+              <option value="Круиз">Круиз</option>
+              <option value="Девичник">Девичник</option>
+              <option value="Парусная регата">Парусная регата</option>
+              <option value="Ужин на яхте">Ужин на яхте</option>
+              <option value="Сертификат">Сертификат</option>
+            </select>
+          </div>
+          <div class="col-md-3 mb-3">
+            <input type="tel" class="form-control form-control-lg rounded-pill border-success" placeholder="Номер телефона">
+          </div>
+          <div class="col-md-3 mb-3"></div>  
+        </div>
+        <div class="row">
+          <div class="col-md-3 mb-3">
+            <input type="email" class="form-control form-control-lg rounded-pill border-success" placeholder="Почта">
+          </div>
+          <div class="col-md-3 mb-3">
+            <input type="date" class="form-control form-control-lg rounded-pill border-success">
+          </div>
+          <div class="col-md-3 mb-3">
+            <input type="number" class="form-control form-control-lg rounded-pill border-success" placeholder="Часы" min="0" max="23">
+          </div>
+          <div class="col-md-3 mb-3 d-flex justify-content-end">
+            <button type="submit" class="btn btn-success btn-lg rounded-pill w-100">Записаться</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+        
+	   
+	   
+    <script>
+        function updateService() {
+            const serviceSelect = document.getElementById("service");
+            const selectedService = serviceSelect.options[serviceSelect.selectedIndex].text;
+            console.log(selectedService);
+        }
+        document.querySelector('form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const myModal = new bootstrap.Modal(document.getElementById('successModal'));
+            myModal.show();
+        });
+
+    </script>
+	   
+	
+<div class="extra-infooo">
+    <div class="extra-content">
+        <h2 class="extra-title2">Что после записи?</h2>
+        <div class="row extra-titles">
+            <div class="col-md-6 first-extra-titles">
+                <p class="extra-first">1</p>
+                <p class="extra-first-discr">На указанный вами адрес электронной<br>почты, а также по номеру телефона сразу<br>же придет сообщение с самой важной<br>информацией (адрес, время за которое<br>вам нужно приехать, объяснение как дойти<br>до яхты, причины, по которым прогулка<br>может быть перенесена на другое время,<br>а также правила поведения на борту).</p>
+            </div>
+            <div class="col-md-6 second-extra-titles">
+                <p class="extra-second">2</p>
+                <p class="extra-second-discr">В ближайший час вам позвонит наш<br>менеджер для уточнения всех<br>подробностей прогулки. Например,<br>если с вами будут дети, то нужно обязательно<br>уточнить их возраст, чтобы им подобрали<br>подходящие по размеру спасательные<br>жилеты. Также с менеджером вы сможете<br>обсудить желаемый и наиболее<br>подходящий маршрут и задать<br>интересующие вопросы.</p>
+            </div>
+        </div>
+        <div class="row extra-titles mt-4">
+            <div class="col-md-6 first-extra-titles">
+                <p class="extra-first">3</p>
+                <p class="extra-first-discr">В выбранное время и дату, при условии<br>хороших погодных условий, вы приезжаете<br>в яхт-клуб, где на кпп вас встречает<br>и провожает до яхты капитан. После этого<br>начинается ваша незабываемая прогулка!</p>
+            </div>
+            <div class="col-md-6 second-extra-titles">
+                <p class="extra-second">4</p>
+                <p class="extra-second-discr">В случае плохих погодных условий,<br>в выбранный вами день, за несколько часов<br>до прогулки с вами свяжется наш менеджер<br>и уведомит вас о том, что прогулку<br>придется перенести. Вы выберете другую<br>подходящую дату.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+	
+	
+	<div class="footer-container">
+    <div class="columns">
+        <div class="footer-first-column">
+            <p class="footer-record">Записаться по телефону:</p>
+            <p class="footer-record1">+7 (927) 771 77 05</p>
+        </div>
+        <div class="footer-second-column">
+            <p class="footer-record">Наши социальные сети:</p>
+            <div class="links">
+                <a href="https://vk.com/ss_kireeva" target="_blank">
+                    <img src="images/inst.png" alt="Instagram" class="icon">
+                </a>
+                <a href="https://vk.com/ss_kireeva" target="_blank">
+                    <img src="images/vk.png" alt="VK" class="icon">
+                </a>
+                <a href="https://vk.com/ss_kireeva" target="_blank">
+                    <img src="images/tg.png" alt="Telegram" class="icon">
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="logotip">
+        <img src="images/4.png" alt="Logo" class="logo">
+    </div>
+</div>
+	
+	
+	
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

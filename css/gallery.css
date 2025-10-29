@@ -1,0 +1,647 @@
+@charset "utf-8";
+/* CSS Document */
+
+@font-face {
+    font-family: 'Forum';
+    src: url('font/Forum-Regular.ttf') format('truetype'); 
+}
+
+body {
+	display: grid;
+	background-color: #FBF3E2;
+    margin: 0;
+	justify-items: center;
+}
+
+/* 1 КОНТЕЙНЕР С ШАПКОЙ --------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+.grid-header {
+    display: grid;
+    grid-gap: 5vw;
+    padding: 2rem; 
+    grid-template-columns: repeat(5, 1fr); 
+    grid-template-rows: auto;
+    font-family: 'Forum';
+    font-size: 1.5rem; 
+    color: #013D59;
+}
+
+.btn {
+    border: none;
+	padding: 0.6rem;
+    border-radius: 1.5rem;
+    color: #013D59;
+    background-color: rgba(255, 255, 255, 0);
+    font-size: 1.5rem; 
+    font-family: 'Forum';
+}
+
+.btn:hover {
+    background-color: rgba(255, 255, 255, 0);
+    border: 0.0625rem solid #F4A258;
+    color: #F4A258;
+}
+
+.btn:active {
+    border: 0.0625rem solid #013D59; 
+    color: #013D59;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+
+/* 2 КОНТЕЙНЕР С ВЫБОРОМ --------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+	
+.title {
+	margin-bottom: 55px;
+	margin-top: 140px;
+	display: flex;
+	justify-content: center;
+	font-family: 'Forum';
+    font-size: 96px;
+	color: #003D5A;
+}
+
+
+.content {
+    display: grid;
+	grid-gap: 20px;
+	align-items: center;
+	grid-template-columns: 375px 210px 210px 210px 210px;
+	grid-template-rows: 74px;
+    padding: 0 20px;
+	margin-bottom: 140px;
+	border-top: 3px solid #013D59;  
+    border-bottom: 3px solid #013D59; 
+    border-left: none;              
+    border-right: none; 
+}
+
+.graceButton {
+	grid-column-start: 4;
+	grid-column-end: 5;
+}
+
+.angelButton {
+	grid-column-start: 5;
+	grid-column-end: 6;
+}
+
+.title2 {
+	grid-column-start: 1;
+	grid-column-end: 4;
+    font-size: 40px;
+    color: #013D59;
+}
+
+
+.button {
+    padding: 10px 20px;
+	text-align: center;
+    background-color: #90BFD8;
+	font-size: 24px; 
+    font-family: 'Forum';
+    color: #FBF3E2;
+    border-radius: 20px; 
+	border: none;
+}
+
+.button:hover {
+    background-color: #FBF3E2; 
+    color: #90BFD8;
+	border: 3px solid #90BFD8;
+}
+
+.button:active {
+    border: 3px solid #708C69; 
+    color: #708C69; 
+    background-color: #FBF3E2;
+}
+
+/* 3 КОНТЕЙНЕР С ЯХТОЙ GRACE ---------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+.title3 {
+    font-size: 40px;
+    color: #013D59;
+}
+.photo-container {
+  padding: 10px;
+  max-height: 375px;
+  max-width: 1360px;
+  overflow-x: auto; /* горизонтальная прокрутка для контейнера изображений */
+  overflow-y: hidden;
+  margin-bottom: 55px;
+}
+
+.carousel {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-columns: repeat(6, 1fr);
+  grid-gap: 20px;
+}
+.photo-container .carousel {
+	white-space: nowrap;
+	cursor: pointer;
+}
+
+.carousel img {
+  width: 440px;
+  height: 375px;
+  object-fit: cover; 
+}
+
+
+/* 4 КОНТЕЙНЕР Со стрелками ---------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+.strelki-container {
+	display: grid;
+	grid-template-columns: repeat(13, 1fr);
+	grid-template-rows: 1fr;
+	gap: 10px;
+	margin-bottom: 140px;
+}
+
+.svg-item {
+	grid-column-start: 12;
+	grid-column-end: 13;
+	grid-row-start: 1;
+	grid-row-end: 1;
+}
+
+.svg-item-mirrored {
+	grid-column-start: 2;
+	grid-column-end: 3; 
+	grid-row-start: 1;
+	grid-row-end: 1;
+}
+
+.svg-item:hover path,
+.svg-item-mirrored:hover path {
+    fill: #F4A258; 
+}
+/* 5 КОНТЕЙНЕР С ЯХТОЙ ANGEL ---------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+.title4 {
+    font-size: 40px;
+    color: #013D59;
+	margin-bottom: 55px;
+}
+
+.gallery-container {
+    padding: 10px;
+    max-height: 629px;
+    max-width: 1360px;
+    overflow-x: auto; /* горизонтальная прокрутка для контейнера изображений */
+    overflow-y: hidden;
+    margin-bottom: 55px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(21, 1fr);
+    grid-template-rows: repeat(8, 3vw); /* viewport width*/
+    grid-gap: 20px; 
+    min-width:  2000px;
+}
+
+.gallery__item {
+	margin: 0px;
+}
+ 
+.gallery__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+ 
+.gallery__item--1 {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  grid-row-start: 1;
+  grid-row-end: 7;
+}
+ 
+.gallery__item--2 {
+  grid-column-start: 4;
+  grid-column-end: 7;
+  grid-row-start: 1;
+  grid-row-end: 5;
+}
+ 
+.gallery__item--3 {
+  grid-column-start: 7;
+  grid-column-end: 10;
+  grid-row-start: 1;
+  grid-row-end: 6;
+}
+ 
+.gallery__item--4 {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  grid-row-start: 7;
+  grid-row-end: 9;
+}
+ 
+.gallery__item--5 {
+  grid-column-start: 4;
+  grid-column-end: 7;
+  grid-row-start: 5;
+  grid-row-end: 9;
+}
+ 
+.gallery__item--6 {
+  grid-column-start: 7;
+  grid-column-end: 10;
+  grid-row-start: 6;
+  grid-row-end: 9;
+ 
+}
+
+.gallery__item--7 {
+  grid-column-start: 10;
+  grid-column-end: 14;
+  grid-row-start: 1;
+  grid-row-end: 5;
+ 
+}
+
+.gallery__item--8 {
+  grid-column-start: 10;
+  grid-column-end: 14;
+  grid-row-start: 5;
+  grid-row-end: 9;
+ 
+}
+
+.gallery__item--9 {
+  grid-column-start: 14;
+  grid-column-end: 18;
+  grid-row-start: 1;
+  grid-row-end: 4;
+ 
+}
+
+.gallery__item--10 {
+  grid-column-start: 14;
+  grid-column-end: 18;
+  grid-row-start: 4;
+  grid-row-end: 9;
+ 
+}
+
+.gallery__item--11 {
+  grid-column-start: 18;
+  grid-column-end: 22;
+  grid-row-start: 1;
+  grid-row-end: 5;
+ 
+}
+
+.gallery__item--12 {
+  grid-column-start: 18;
+  grid-column-end: 22;
+  grid-row-start: 5;
+  grid-row-end: 9;
+ 
+}
+
+/* 6 КОНТЕЙНЕР С формами ---------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+.form-title {
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom: 55px;
+    font-family: 'Forum';
+    font-size: 96px;
+    color: #003D5A;
+    line-height: 1.0; 
+}
+
+.main-form-cont {
+    display: grid;
+	width: 80%;
+	margin-left: 20%;
+}
+
+.forms-cont {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px; 
+    width: 70%;
+}
+
+.third-cont {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+}
+
+.first-column, .second-column, .third-column {
+    display: grid;
+    grid-template-rows: auto; /* Автоматическая высота для строк */
+    gap: 10px; 
+}
+
+.input-field1 {
+    padding: 7.2% 11.3%;
+    border: 2px solid #003D5A;
+    background-color: #FBF3E2;
+    color: #003D5A;
+    font-size: 24px;
+    text-align: center;
+    font-family: 'Forum';
+    border-radius: 25px;
+}
+
+.input-field1:hover {
+    border: 2px solid #F4A258; 
+    color: #F4A258; 
+    background-color: #FBF3E2;
+}
+
+.input-field, .input-time {
+    padding: 7.2% 11.3%;
+    border: 2px solid #003D5A;
+    background-color: #FBF3E2;
+    color: #003D5A;
+    font-size: 24px;
+    text-align: center;
+    font-family: 'Forum';
+    border-radius: 25px;
+}
+
+.input-field:hover, .input-time:hover {
+    border: 2px solid #F4A258; 
+    color: #F4A258; 
+    background-color: #FBF3E2;
+}
+
+.submit-btn {
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    height: 70px;
+    padding: 6.1% 70%; 
+    background-color: #708C69;
+    color: #FBF3E2;
+    border: none;
+    border-radius: 25px;
+    font-size: 32px;
+    font-family: 'Forum';
+    text-align: center;
+}
+
+
+.submit-btn:hover {
+    background: #FBF3E2;
+    border: 2px solid #708C69;
+    color: #708C69;
+}
+
+.submit-btn:active {
+    background: #FBF3E2;
+    border: 2px solid #003D5A;
+    color: #003D5A;
+}
+
+.success-message {
+    position: fixed; /* фиксированное позиционирование */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* полупрозрачный фон */
+    z-index: 1000; /* отображение выше остальных элементов */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    width: 1080px;
+    height: 489px;
+    background: #708C69; /* Фон модального окна */
+    color: #FBF3E2;
+    font-family: 'Forum';
+    padding: 20px; 
+    border-radius: 30px;
+    text-align: center; 
+}
+
+.sucess-title {
+    margin-left: 127px;
+    margin-right: 127px;
+    margin-top: 106px;
+    font-size: 64px;
+    margin-bottom: 34px;
+}   
+
+.sucess-discr {
+    font-size: 24px;
+    margin-bottom: 34px;
+}
+
+.close-btn {
+    font-family: 'Forum';
+    padding: 15px 38px; 
+    border: none;
+    border-radius: 25px; 
+    background-color: #F4A258; 
+    color: #FBF3E2; 
+    font-size: 32px; 
+}
+
+.close-btn-x {
+    display: flex;
+    justify-content: flex-end;
+    font-family: 'Forum';
+    border: none; 
+    background-color: #708C69; 
+    color: #FBF3E2; 
+    font-size: 32px; 
+}
+
+.close-btn-x:hover {
+    border: none; 
+    color: #F4A258; 
+    background-color: #708C69;
+}
+
+.close-btn-x:active {
+    border: none; 
+    color: #FBF3E2; 
+    background-color: #708C69;
+}
+
+.close-btn:hover {
+    border: 2px solid #F4A258; 
+    color: #F4A258; 
+    background-color: #FBF3E2;
+}
+
+.close-btn:active {
+    border: 2px solid #708C69; 
+    color: #708C69; 
+    background-color: #FBF3E2; 
+}
+
+/* 7 КОНТЕЙНЕР С FOOTER ---------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+.footer-container {
+    display: grid;
+    grid-template-rows: auto 1fr; /* две строки первая для колонок, вторая для логотипа */
+    width: 100%;
+    margin-top: 140px;
+    height: 375px;
+    background: #003D5A;
+    color: #FBF3E2;
+    font-size: 40px;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 0 17%;
+	justify-items: center;
+}
+
+.logotip {
+    display: grid;
+    justify-content: center;
+    margin-top: 2.9%;
+}
+
+.links {
+    display: grid;
+    grid-template-columns: repeat(3, 45px); /* три колонки для иконок */
+    gap: 66px;
+}
+
+.logo {
+    width: auto;
+    height: 81px;
+
+}
+
+.icon {
+    width: auto;
+    height: 45px;
+}
+
+/* СТРАНИЦА С УСЛУГАМИ ---------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+.grid-services {
+    display: grid;
+    width: 1360px;
+    height: 420px;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(12, 1fr); 
+    gap: 20px; 
+	margin-bottom: 55px;
+}
+
+.imgimg {
+    grid-column: 2 / 6; 
+    grid-row: 1 / 7; 
+    width: 100%; /* заставляет изображение занимать всю ширину ячейки */
+    height: auto; /* сохраняет пропорции изображения */
+    object-fit: cover; /* обеспечивает обрезку изображения, чтобы оно заполнило контейнер */
+}
+
+.text-container {
+    grid-column: 6 / 12; 
+    grid-row: 1 / 4; 
+}
+
+.text-container-2 {
+ grid-column-start: 6;
+  grid-column-end: 12;
+  grid-row-start: 5;
+  grid-row-end: 10;
+}
+
+.text-line-1 {
+    margin: 0; 
+	color: #708C69;
+    font-size: 40px;
+    font-family: 'Forum';
+}
+
+.text-line-2 {
+    margin: 0; 
+	color: #003D5A;
+    font-size: 24px;
+    font-family: 'Forum';
+}
+
+.price-container {
+    grid-column: 6 / 8; 
+    grid-row: 3; 
+    display: flex;
+    align-items: center; 
+	color: #003D5A;
+    font-size: 24px;
+    font-family: 'Forum';
+	grid-column-start: 6;
+    grid-column-end: 10;
+	grid-row-start: 11;
+    grid-row-end: 12;
+}
+
+.price {
+    background-color: #FBF3E2; /* цвет фона для плашки */
+	border: 2px solid #013D59;
+    border-radius: 25px; 
+    padding: 10px 30px;
+}
+
+.signup-button {
+
+  grid-column-start: 6;
+  grid-column-end: 12;
+  grid-row-start: 11;
+  grid-row-end: 12;
+}
+.signup-button {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-family: 'Forum';
+    padding: 0.417em 1.291em; 
+    border: none; 
+    border-radius: 24px; 
+    background-color: #F4A258; 
+    color: #FBF3E2; 
+    font-size: 24px; 
+	margin-right: 11.65%;
+	margin-left: 46.86%;
+}
+.signup-button:hover {
+    border: 2px solid #F4A258; 
+    color: #F4A258; 
+	background-color: #FBF3E2;
+}
+
+.signup-button:active {
+    border: 2px solid #003D5A; 
+    color: #003D5A; 
+    background-color: #FBF3E2 
+}
+
+.signup-button:hover svg path {
+    fill: #F4A258; /* Цвет стрелки при наведении */
+}
+
+.signup-button:active svg path {
+    fill: #003D5A; /* Цвет стрелки при нажатии */
+}
+
+.gallery__item--0 {
+  grid-column-start: 2;
+  grid-column-end: 6;
+  grid-row-start: 1;
+  grid-row-end: 12;
+}
+
+.gallery__img_1 {
+    border-radius: 25px;
+}

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+	
+<head>
+	<meta charset="utf-8">
+	<title>Main</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+	<header class="header">
+		<div class="header-buttons">
+			<button class="btn">Главная</button>
+			<button class="btn">О компании</button>
+			<button class="btn" onclick="location.href='signing.html'">Запись</button>
+			<button class="btn" onclick="location.href='services.html'">Услуги</button>
+			<button class="btn" onclick="location.href='gallery.html'">Галерея фотографий</button>
+		</div>
+		<div class="header-content">
+			<p class="header-title">Bliss Yacht</p>
+			<p class="header-description">Прогулки на парусных яхтах <br>в городе Тольятти.</p>
+        </div>
+
+    </header>
+	
+	<div class="info-container">
+		<div class="info">
+		<div class="img">	
+        <img src="images/2.jpg" alt="Девушка на яхте" class="info-image">
+		</div>
+        <div class="info-block">
+            <p class="info-subtitle">О нас</p>
+            <p class="info-text">Если вы ищете захватывающие приключения и романтические<br>путешествия, хотите насладиться живописными пейзажами,<br>великолепными закатами и рассветами или просто стремитесь<br>к новым впечатлениям, мы – ваше идеальное решение!<br><br>Наши яхты оснащены всем необходимым оборудованием<br>для комфортного и безопасного пребывания на борту.</p>
+            <button class="info-btn">Узнать подробнее 
+            <svg width="92" height="16" viewBox="0 0 92 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M91.7071 8.7071C92.0976 8.31657 92.0976 7.68341 91.7071 7.29289L85.3431 0.928925C84.9526 0.5384 84.3195 0.538401 83.9289 0.928925C83.5384 1.31945 83.5384 1.95261 83.9289 2.34314L89.5858 7.99999L83.9289 13.6568C83.5384 14.0474 83.5384 14.6805 83.9289 15.0711C84.3195 15.4616 84.9526 15.4616 85.3431 15.0711L91.7071 8.7071ZM8.74228e-08 9L91 8.99999L91 6.99999L-8.74228e-08 7L8.74228e-08 9Z" fill="#FBF3E2"/>
+            </svg>
+</button>
+        </div>
+		</div>
+    </div>
+	
+	
+	  <p class="form-title">Запишитесь<br>на прогулку</p>
+	<div class="main-form-cont">
+	  <div class="forms-cont">
+	  <div class="third-cont">
+            <div class="first-column">
+				<input type="text" placeholder="ФИО" class="input-field1" >
+				<select id="service" class="input-field" onchange="updateService()">
+                    <option value="" disabled selected>Выберите услугу</option>
+                    <option value="Прогулка на яхте">Прогулка на яхте</option>
+                    <option value="Круиз">Круиз</option>
+                    <option value="Девичник">Девичник</option>
+                    <option value="Парусная регата">Парусная регата</option>
+                    <option value="Ужин на яхте">Ужин на яхте</option>
+                    <option value="Сертификат">Сертификат</option>
+                </select>
+            </div>
+		  
+		    <div class="second-column">
+				<input type="tel" placeholder="Номер телефона" class="input-field1">
+				 <input type="date" id="date" class="input-field">
+			</div>
+		  
+		  	<div class="third-column">
+				<input type="email" placeholder="Почта" class="input-field1">
+				<input type="number" placeholder="Часы" class="input-time" min="0" max="23">
+			</div>
+ 
+        <div class="success-message" style="display: none;">
+            <div class="modal">
+			    <button class="close-btn-x" onclick="closeMessage()">✖</button>
+                <p class="sucess-title">Спасибо, ваша запись сделана!</p>
+				<p class="sucess-discr">Наш менеджер свяжется с вами в ближайшее время</p>
+                <button class="close-btn" onclick="closeMessage()">Вернуться на сайт</button>
+            </div>
+        </div>
+	</div>
+		  	<button class="submit-btn">Записаться</button> 
+	</div>
+	</div>
+	
+     <script>
+        function updateService() {
+            const serviceSelect = document.getElementById("service");
+            const selectedService = serviceSelect.options[serviceSelect.selectedIndex].text;
+            console.log(selectedService);
+        }
+
+        document.querySelector('.submit-btn').addEventListener('click', function() {
+            document.querySelector('.success-message').style.display = 'flex';
+        });
+
+        function closeMessage() {
+            document.querySelector('.success-message').style.display = 'none';
+        }
+    </script>
+	
+	
+	<div class="extra-infooo">
+	<div class="extra-info">
+			<p class="extra-title2">Популярные маршруты</p>
+		<div class="extra-titles">
+			<div class="first-extra-titles">
+				<p class="extra-first">2 часа</p>
+				<p class="extra-first-discr">Идем через акваторию к подножью<br>Жигулевских гор до Овечьего оврага.<br>Место очень живописное, узкая полоса<br>каменного пляжа прячет за собой<br>секретное внутреннее озеро с чистой<br>теплой водой! Можно сделать остановку<br>на купание и любование.</p>
+			</div>
+			<div class="second-extra-titles">
+				<p class="extra-second">3 часа</p>
+				<p class="extra-second-discr">Яблоневый овраг для любителей<br>промышленной архитектуры! Овраг<br>словно бы разрезает гряду Жигулевских<br>гор и выходит к Волге. Склоны оврага<br>сложены пластами известняков<br>и доломитов.</p>
+			</div>
+		</div>
+	</div>
+	</div>
+
+	<p class="super-title">Услуги</p>
+<div class="super-container">
+	<div class="super-services">
+		<div class="super-first">
+			<p class="sf">Прогулка<br>на яхте</p>
+			<img src="images/6.jpg" alt="Прогулка на яхте" class="service-image">
+		</div>
+		<div class="super-second">
+			<p class="ss">Круиз</p>
+			<img src="images/7.jpg" alt="Прогулка на яхте" class="service-image">
+		</div>
+		<div class="super-third">
+			<p class="st">Девичник</p>
+			<img src="images/8.jpg" alt="Прогулка на яхте" class="service-image">
+		</div>
+		<div class="super-fourth">
+			<p class="sfo">Парусная<br>регата</p>
+			<img src="images/9.jpg" alt="Прогулка на яхте" class="service-image">
+		</div>
+		<div class="super-fifth">
+			<p class="sfi">Ужин<br>на яхте</p>
+			<img src="images/10.jpg" alt="Прогулка на яхте" class="service-image">
+		</div>
+		<div class="super-sixth">
+			<p class="si">Сертификат</p>
+			<img src="images/11.jpg" alt="Прогулка на яхте" class="service-image">
+		</div>
+	</div>
+</div>	
+	<div class="baton">
+	<button class="info-btnn">Узнать подробнее<svg width="92" height="16" viewBox="0 0 92 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+	<path d="M91.7071 8.7071C92.0976 8.31657 92.0976 7.68341 91.7071 7.29289L85.3431 0.928925C84.9526 0.5384 84.3195 0.538401 83.9289 0.928925C83.5384 1.31945 83.5384 1.95261 83.9289 2.34314L89.5858 7.99999L83.9289 13.6568C83.5384 14.0474 83.5384 14.6805 83.9289 15.0711C84.3195 15.4616 84.9526 15.4616 85.3431 15.0711L91.7071 8.7071ZM8.74228e-08 9L91 8.99999L91 6.99999L-8.74228e-08 7L8.74228e-08 9Z" fill="#FBF3E2"/>
+	</svg></button>
+	</div>
+	
+	
+<div class="footer-container">
+		<div class="columns">
+		<div class="footer-first-column">
+			<p class="footer-record">Записаться по телефону:</p>
+			<p class="footer-record1">+7 (927) 771 77 05</p>
+		</div>
+		<div class="footer-second-column">
+			<p class="footer-record">Наши социальные сети:</p>
+			<div class="links">
+				<a href="https://vk.com/ss_kireeva" target="_blank">
+					<img src="images/inst.png" alt="Instagram" class="icon">
+				</a>
+				<a href="https://vk.com/ss_kireeva" target="_blank">
+					<img src="images/vk.png" alt="VK" class="icon">
+				</a>
+				<a href="https://vk.com/ss_kireeva" target="_blank">
+					<img src="images/tg.png" alt="Telegram" class="icon">
+				</a>
+			</div>
+		</div>
+		</div>
+	<div class="logotip">
+    	<img src="images/4.png" alt="Logo" class="logo">
+	</div>
+</div>
+	
+	
+</body>
+</html>
